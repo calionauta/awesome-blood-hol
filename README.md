@@ -194,6 +194,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Port of Google's libphonenumber for parsing, validating, and formatting phone numbers.
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - LINQ-style query library for Blood, with a typed SQL builder for SQLite and PostgreSQL.
 - [liquid](https://github.com/sebastienros/bouze/blob/main/pkg/liquid/README.md) - Zero-dependency Liquid template engine in pure Blood with no host capabilities (`caps: []`), configurable parser and runtime options, host hooks, and Golden Liquid compliance tests.
+- [live.blood](https://github.com/calionauta/live.blood) - Typed live state codec and SSE transport for Blood servers and zero-import ui.web Wasm clients, with Native and Datastar wire formats.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Pure-Blood MongoDB client with pooling, replica set failover & transactions for Blood language.
 - [mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) - MQTT 5 and 3.1.1 client library for Blood language.
 - [Octet](https://github.com/SilentBless/octet) - Generates a zero-copy reader and a writer that fills in lengths and checksums from one binary layout.
